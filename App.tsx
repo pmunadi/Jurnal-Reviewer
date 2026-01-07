@@ -89,7 +89,7 @@ const App: React.FC = () => {
 
       <footer className="bg-slate-50 border-t py-8 mt-auto">
         <div className="max-w-6xl mx-auto px-4 text-center text-slate-500 text-sm">
-          <p>© 2024 AI Journal Review Assistant. Dibuat untuk Kemajuan Akademik.</p>
+          <p>© 2025 AI Journal Review Assistant. Dibuat oleh Pramudya Munadi untuk Kemajuan Akademik.</p>
         </div>
       </footer>
     </div>
